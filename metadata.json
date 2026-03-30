@@ -1,0 +1,5 @@
+{
+  "name": "TubeDigest",
+  "description": "AI-powered YouTube video summarizer that extracts transcripts and generates concise summaries using Gemini.",
+  "requestFramePermissions": []
+}
